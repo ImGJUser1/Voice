@@ -1,0 +1,35 @@
+[
+  {
+    "id": 1,
+    "name": "Good Morning",
+    "trigger": "voice:good morning",
+    "actions": [
+      {
+        "type": "speak",
+        "message": "Good morning! Have a great day!"
+      },
+      {
+        "type": "weather",
+        "location": "current"
+      }
+    ],
+    "enabled": true
+  },
+  {
+    "id": 2,
+    "name": "Good Night",
+    "trigger": "voice:good night",
+    "actions": [
+      {
+        "type": "speak",
+        "message": "Good night! Sleep well!"
+      },
+      {
+        "type": "smart_home",
+        "device": "all lights",
+        "action": "off"
+      }
+    ],
+    "enabled": true
+  }
+]

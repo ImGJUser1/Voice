@@ -1,0 +1,24 @@
+# Core (existing)
+faiss-cpu
+sentence-transformers
+cryptography
+sqlalchemy
+watchdog
+pandas
+numpy
+browserhistory
+
+# New: Local advanced LLM (optional, for summaries without cloud)
+transformers  # For Hugging Face models
+
+# New: Optional cloud APIs and integrations (install with pip install .[cloud])
+google-generativeai  # Gemini
+openai  # ChatGPT/OpenAI
+anthropic  # Claude
+slack-sdk  # Slack
+google-api-python-client  # Gmail
+google-auth-oauthlib  # Gmail auth
+google-auth  # Gmail auth
+notion-client  # Notion
+whatsapp-python  # WhatsApp (extensibility example)
+nltk  # Local sentiment/entity (advanced features)

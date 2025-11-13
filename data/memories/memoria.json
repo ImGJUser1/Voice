@@ -1,0 +1,10 @@
+[
+  {
+    "id": 1,
+    "content": "User named the assistant 'chitti' and set location to 'hyderabad'",
+    "type": "system_event",
+    "source": "setup:system_event",
+    "timestamp": "2025-11-12T17:19:16.438724",
+    "metadata": {}
+  }
+]

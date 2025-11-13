@@ -1,0 +1,29 @@
+HiJammePro/
+├── main.py                 # Entry point
+├── core/
+│   ├── __init__.py
+│   ├── assistant.py        # Main assistant class
+│   ├── memory_manager.py   # Memory system
+│   ├── voice_engine.py     # Speech recognition & TTS
+│   └── gui_manager.py      # GUI components
+|   └── settings_manager.py
+|   └── memoria_integration.py
+├── features/
+│   ├── __init__.py
+│   ├── smart_home.py       # IoT device control
+│   ├── productivity.py     # Notes, tasks, reminders
+│   ├── learning_engine.py  # Personalized learning
+│   ├── automation.py       # Automation rules
+│   ├── calendar_sync.py    # Calendar integration
+│   ├── communication.py    # Email & messaging
+│   ├── web_integration.py  # Web scraping & APIs
+│   └── computer_vision.py  # Image analysis
+├── utils/
+│   ├── __init__.py
+│   ├── config.py           # Configuration management
+│   ├── helpers.py          # Utility functions
+│   └── constants.py        # Constants
+└── data/
+    ├── memories/           # Memory database
+    ├── config/            # User settings
+    └── models/            # AI models

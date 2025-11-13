@@ -1,0 +1,16 @@
+{
+  "enabled": false,
+  "sources": {
+    "file_system": true,
+    "browser_history": true,
+    "conversations": true,
+    "app_activity": true
+  },
+  "paths": [
+    "C:\\Users\\HP\\Documents",
+    "C:\\Users\\HP\\Downloads",
+    "C:\\Users\\HP\\Desktop"
+  ],
+  "privacy_consent": false,
+  "last_ingestion": null
+}

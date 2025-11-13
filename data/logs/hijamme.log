@@ -1,0 +1,55 @@
+2025-11-12 17:14:32,532 - numexpr.utils - INFO - NumExpr defaulting to 4 threads.
+2025-11-12 17:18:55,393 - numexpr.utils - INFO - NumExpr defaulting to 4 threads.
+2025-11-12 17:18:56,184 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\HP\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-11-12 17:18:56,185 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\HP\AppData\Local\Programs\Python\Python311\Lib\site-packages\comtypes\gen'
+2025-11-12 17:32:52,536 - numexpr.utils - INFO - NumExpr defaulting to 4 threads.
+2025-11-12 17:32:53,370 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\HP\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-11-12 17:32:53,371 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\HP\AppData\Local\Programs\Python\Python311\Lib\site-packages\comtypes\gen'
+2025-11-12 17:45:54,533 - numexpr.utils - INFO - NumExpr defaulting to 4 threads.
+2025-11-12 17:45:55,139 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\HP\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-11-12 17:45:55,139 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\HP\AppData\Local\Programs\Python\Python311\Lib\site-packages\comtypes\gen'
+2025-11-12 18:21:27,631 - root - ERROR - Import error:
+Traceback (most recent call last):
+  File "C:\Users\HP\Downloads\Applications\Hi Jamme\main.py", line 101, in main
+    from core.assistant import HiJammePro
+  File "C:\Users\HP\Downloads\Applications\Hi Jamme\core\__init__.py", line 7, in <module>
+    from .assistant import HiJammePro
+  File "C:\Users\HP\Downloads\Applications\Hi Jamme\core\assistant.py", line 13, in <module>
+    from features import (
+  File "C:\Users\HP\Downloads\Applications\Hi Jamme\features\__init__.py", line 8, in <module>
+    from .smart_home import SmartHomeManager
+  File "C:\Users\HP\Downloads\Applications\Hi Jamme\features\smart_home.py", line 3, in <module>
+    from core.scheduler_service import SchedulerService
+  File "C:\Users\HP\Downloads\Applications\Hi Jamme\core\scheduler_service.py", line 3, in <module>
+    from apscheduler.schedulers.background import BackgroundScheduler
+ModuleNotFoundError: No module named 'apscheduler'
+2025-11-12 18:28:00,995 - numexpr.utils - INFO - NumExpr defaulting to 4 threads.
+2025-11-12 18:28:01,781 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\HP\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-11-12 18:28:01,781 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\HP\AppData\Local\Programs\Python\Python311\Lib\site-packages\comtypes\gen'
+2025-11-12 18:38:00,675 - numexpr.utils - INFO - NumExpr defaulting to 4 threads.
+2025-11-12 18:38:01,239 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\HP\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-11-12 18:38:01,239 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\HP\AppData\Local\Programs\Python\Python311\Lib\site-packages\comtypes\gen'
+2025-11-12 18:46:46,038 - numexpr.utils - INFO - NumExpr defaulting to 4 threads.
+2025-11-12 18:46:46,614 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\HP\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-11-12 18:46:46,614 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\HP\AppData\Local\Programs\Python\Python311\Lib\site-packages\comtypes\gen'
+2025-11-12 18:57:25,255 - numexpr.utils - INFO - NumExpr defaulting to 4 threads.
+2025-11-12 18:57:25,846 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\HP\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-11-12 18:57:25,846 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\HP\AppData\Local\Programs\Python\Python311\Lib\site-packages\comtypes\gen'
+2025-11-12 19:04:59,201 - numexpr.utils - INFO - NumExpr defaulting to 4 threads.
+2025-11-12 19:04:59,872 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\HP\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-11-12 19:04:59,872 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\HP\AppData\Local\Programs\Python\Python311\Lib\site-packages\comtypes\gen'
+2025-11-12 19:06:17,946 - numexpr.utils - INFO - NumExpr defaulting to 4 threads.
+2025-11-12 19:06:18,600 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\HP\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-11-12 19:06:18,602 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\HP\AppData\Local\Programs\Python\Python311\Lib\site-packages\comtypes\gen'
+2025-11-12 19:37:53,972 - numexpr.utils - INFO - NumExpr defaulting to 4 threads.
+2025-11-12 19:37:54,859 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\HP\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-11-12 19:37:54,860 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\HP\AppData\Local\Programs\Python\Python311\Lib\site-packages\comtypes\gen'
+2025-11-13 11:43:56,991 - numexpr.utils - INFO - NumExpr defaulting to 4 threads.
+2025-11-13 11:43:58,029 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\HP\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-11-13 11:43:58,030 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\HP\AppData\Local\Programs\Python\Python311\Lib\site-packages\comtypes\gen'
+2025-11-13 11:52:16,113 - numexpr.utils - INFO - NumExpr defaulting to 4 threads.
+2025-11-13 11:52:17,567 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\HP\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-11-13 11:52:17,568 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\HP\AppData\Local\Programs\Python\Python311\Lib\site-packages\comtypes\gen'
+2025-11-13 11:58:31,818 - numexpr.utils - INFO - NumExpr defaulting to 4 threads.
+2025-11-13 11:58:32,480 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\HP\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2025-11-13 11:58:32,481 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\HP\AppData\Local\Programs\Python\Python311\Lib\site-packages\comtypes\gen'

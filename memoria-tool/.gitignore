@@ -1,0 +1,9 @@
+# Ignore Python venv
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore node modules
+js-wrapper/node_modules/
